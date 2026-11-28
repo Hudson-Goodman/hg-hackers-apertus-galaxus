@@ -53,7 +53,7 @@ not a final score.
 | `galaxus/src/galaxus/posthoc.py` | per-dimension logit-adjustment fit with cross-check |
 | `galaxus/src/galaxus/smoke_train.py`, `train_r1_letters_backup.py` | early smoke test and the letters-arm backup |
 | `kaggle/` | download, local scoring, submission merge and validation, final-run script |
-| `galaxus-*.md`, `jev-research.md`, `oumi-jev-article-notes.md` | plan, review, strategy and research notes |
+| `docs/notes/galaxus-*.md`, `docs/notes/jev-research.md`, `docs/notes/oumi-jev-article-notes.md` | plan, review, strategy and research notes |
 
 ## Usage
 

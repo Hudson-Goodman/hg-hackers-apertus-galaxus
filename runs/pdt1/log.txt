@@ -1,0 +1,12 @@
+features: 5261 images, formatter full
+vision tokenizer dtypes ['torch.float32']
+train pool 11576 holdout 300
+loaded /galaxus/work/runs/pmb4 s800
+LoRA merged into the bf16 weights
+predict 100/300 3.69 img/s fails 0
+predict 200/300 3.72 img/s fails 0
+predict 300/300 3.74 img/s fails 0
+logits -> /galaxus/work/runs/pdt1/dev_head_logits.npz
+features missing for 0 of 300 images
+ORIENT predict: live 300, table-less zero fallbacks 0
+PREDICT done 300 rows, 0 fallbacks, 3.74 img/s -> /galaxus/work/runs/pdt1/dev_pred.csv

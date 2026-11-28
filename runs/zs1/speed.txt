@@ -1,0 +1,28 @@
+OURS bs1_orient: wall 128 s incl. load | peak GPU mem 23.1 GiB | GPU util while loaded: mean 75% | ORIENT predict: live 401, table-less zero fallbacks 0 | PREDICT done 401 rows, 0 fallbacks, 4.33 img/s -> /galaxus/work/runs/zs1/ours_bs1_orient/pred.csv
+OURS bs4_orient: wall 137 s incl. load | peak GPU mem 24.1 GiB | GPU util while loaded: mean 68% | ORIENT predict: live 401, table-less zero fallbacks 0 | PREDICT done 401 rows, 0 fallbacks, 3.67 img/s -> /galaxus/work/runs/zs1/ours_bs4_orient/pred.csv
+OURS bs8_orient: wall 142 s incl. load | peak GPU mem 25.7 GiB | GPU util while loaded: mean 72% | ORIENT predict: live 401, table-less zero fallbacks 0 | PREDICT done 401 rows, 0 fallbacks, 3.48 img/s -> /galaxus/work/runs/zs1/ours_bs8_orient/pred.csv
+OURS bs4_noorient: wall 90 s incl. load | peak GPU mem 19.4 GiB | GPU util while loaded: mean 79% | ORIENT predict: live 0, table-less zero fallbacks 401 | PREDICT done 401 rows, 0 fallbacks, 5.43 img/s -> /galaxus/work/runs/zs1/ours_bs4_noorient/pred.csv
+OURS bs4_orientbatch: wall 117 s incl. load | peak GPU mem 24.1 GiB | GPU util while loaded: mean 80% | ORIENT predict: live 401, table-less zero fallbacks 0 | PREDICT done 401 rows, 0 fallbacks, 4.48 img/s -> /galaxus/work/runs/zs1/ours_bs4_orientbatch/pred.csv
+OURS bs8_orientbatch: wall 122 s incl. load | peak GPU mem 25.7 GiB | GPU util while loaded: mean 87% | ORIENT predict: live 401, table-less zero fallbacks 0 | PREDICT done 401 rows, 0 fallbacks, 4.26 img/s -> /galaxus/work/runs/zs1/ours_bs8_orientbatch/pred.csv
+OURS bs4_fp8: wall 169 s incl. load | peak GPU mem 23.3 GiB | GPU util while loaded: mean 90% | ORIENT predict: live 401, table-less zero fallbacks 0 | PREDICT done 401 rows, 0 fallbacks, 2.85 img/s -> /galaxus/work/runs/zs1/ours_bs4_fp8/pred.csv
+AGREE bs1_orient vs bs4_orient: label agreement {'subject': 0.9975, 'background': 0.9975, 'perspective': 0.9825, 'individuals': 1.0, 'text_classification': 0.995, 'text_language': 1.0} | max |logit diff| 1.544
+AGREE bs8_orient vs bs4_orient: label agreement {'subject': 0.9975, 'background': 1.0, 'perspective': 0.995, 'individuals': 1.0, 'text_classification': 0.995, 'text_language': 1.0} | max |logit diff| 0.896
+AGREE bs4_orientbatch vs bs4_orient: label agreement {'subject': 1.0, 'background': 1.0, 'perspective': 1.0, 'individuals': 1.0, 'text_classification': 1.0, 'text_language': 1.0} | max |logit diff| 0.493
+AGREE bs8_orientbatch vs bs4_orient: label agreement {'subject': 0.9975, 'background': 1.0, 'perspective': 0.995, 'individuals': 1.0, 'text_classification': 0.995, 'text_language': 1.0} | max |logit diff| 0.896
+AGREE bs4_fp8 vs bs4_orient: label agreement {'subject': 0.9875, 'background': 1.0, 'perspective': 0.9476, 'individuals': 0.9975, 'text_classification': 0.9776, 'text_language': 0.98} | max |logit diff| 3.566
+FP8 holdout: FP8: converted 192 decoder projections to e4m3 (per-channel weights, per-token activations)
+FP8 holdout: EVAL loaded_ep0 {"subject": 0.82, "background": 0.93, "perspective": 0.728, "individuals": 0.978, "text_classification": 0.802, "text_language": 0.826, "mean": 0.847} img/s 3.17
+FP8 vs bf16 logits files: val_logits_loaded_ep0.npz vs val_logits_ep0.npz | keys ['image_ids', 'logits_background', 'logits_individuals', 'logits_perspective', 'logits_subject', 'logits_text_classification', 'logits_text_language', 'meta']
+  aligned images: 2371 of 2371 (bf16 file 2371)
+  logits_subject: argmax agreement 0.9739, max |diff| 4.795
+  logits_background: argmax agreement 0.9937, max |diff| 2.761
+  logits_perspective: argmax agreement 0.9435, max |diff| 5.899
+  logits_individuals: argmax agreement 0.9983, max |diff| 3.406
+  logits_text_classification: argmax agreement 0.9895, max |diff| 5.754
+  logits_text_language: argmax agreement 0.9823, max |diff| 3.860
+pod CPUs: 8
+OCR CPU features.py:   400/400 images, 3.2 img/s
+OCR CPU features.py: dev: 400 images in 126s = 3.2 img/s wall (8 workers); per image CV 26.0 ms median, OCR 1372 ms median / 2381 ms mean; 0 errors
+OCR CPU single process: 300 images in 142.9s = 2.10 img/s
+2026-11-28 08:55:20,982 - OrtInferSession - WARNING: CUDAExecutionProvider is not avaiable for current env, the inference part is automatically shifted to be executed under CPUExecutionProvider.
+OCR GPU single process: 300 images in 151.5s = 1.98 img/s

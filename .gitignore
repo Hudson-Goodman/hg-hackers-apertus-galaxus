@@ -39,3 +39,41 @@ final_images/
 img_*.jpg
 img_*.png
 labeling_guideline.*
+
+# Jevified Apertus work products: caches, logits, runs and review pages live in ../work (GALAXUS_WORK_DIR)
+work/
+runs/
+*.npz
+review_errors.html
+suspected_label_errors*.csv
+
+# test caches
+.pytest_cache/
+
+# Phase F hardening: splits, review pages, images, credentials (explicit names; no *token* glob)
+splits.json
+review_*.html
+*.jpg
+*.jpeg
+*.png
+*.npy
+*.pkl
+*.rtf
+tokens.rtf
+access_token
+kaggle.json
+.kaggle/
+.netrc
+*.pem
+*.key
+
+# jevify track (galaxus/): local secrets, tool caches, outputs
+kaggle_api_token
+.playwright-mcp/
+out/
+
+# Never commit competition-derived run outputs (runs/ = teammates' copied HF job logs, force-added)
+runs/**/*.csv
+runs/**/splits_check.json
+runs/**/eval_*.json
+runs/**/label_audit*

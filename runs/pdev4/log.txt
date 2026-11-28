@@ -1,0 +1,61 @@
+features: 5261 images, formatter full
+vision tokenizer dtypes ['torch.float32']
+train pool 11576 holdout 300
+loaded /galaxus/work/runs/pmb4 ep0
+LoRA merged into the bf16 weights
+predict 100/5261 3.67 img/s fails 0
+predict 200/5261 3.68 img/s fails 0
+predict 300/5261 3.71 img/s fails 0
+predict 400/5261 3.73 img/s fails 0
+predict 500/5261 3.74 img/s fails 0
+predict 600/5261 3.75 img/s fails 0
+predict 700/5261 3.75 img/s fails 0
+predict 800/5261 3.74 img/s fails 0
+predict 900/5261 3.75 img/s fails 0
+predict 1000/5261 3.76 img/s fails 0
+predict 1100/5261 3.74 img/s fails 0
+predict 1200/5261 3.73 img/s fails 0
+predict 1300/5261 3.72 img/s fails 0
+predict 1400/5261 3.72 img/s fails 0
+predict 1500/5261 3.72 img/s fails 0
+predict 1600/5261 3.72 img/s fails 0
+predict 1700/5261 3.71 img/s fails 0
+predict 1800/5261 3.71 img/s fails 0
+predict 1900/5261 3.71 img/s fails 0
+predict 2000/5261 3.71 img/s fails 0
+predict 2100/5261 3.70 img/s fails 0
+predict 2200/5261 3.70 img/s fails 0
+predict 2300/5261 3.70 img/s fails 0
+predict 2400/5261 3.70 img/s fails 0
+predict 2500/5261 3.69 img/s fails 0
+predict 2600/5261 3.69 img/s fails 0
+predict 2700/5261 3.68 img/s fails 0
+predict 2800/5261 3.67 img/s fails 0
+predict 2900/5261 3.67 img/s fails 0
+predict 3000/5261 3.67 img/s fails 0
+predict 3100/5261 3.67 img/s fails 0
+predict 3200/5261 3.67 img/s fails 0
+predict 3300/5261 3.67 img/s fails 0
+predict 3400/5261 3.67 img/s fails 0
+predict 3500/5261 3.67 img/s fails 0
+predict 3600/5261 3.67 img/s fails 0
+predict 3700/5261 3.67 img/s fails 0
+predict 3800/5261 3.67 img/s fails 0
+predict 3900/5261 3.67 img/s fails 0
+predict 4000/5261 3.67 img/s fails 0
+predict 4100/5261 3.67 img/s fails 0
+predict 4200/5261 3.67 img/s fails 0
+predict 4300/5261 3.66 img/s fails 0
+predict 4400/5261 3.66 img/s fails 0
+predict 4500/5261 3.66 img/s fails 0
+predict 4600/5261 3.66 img/s fails 0
+predict 4700/5261 3.66 img/s fails 0
+predict 4800/5261 3.66 img/s fails 0
+predict 4900/5261 3.66 img/s fails 0
+predict 5000/5261 3.66 img/s fails 0
+predict 5100/5261 3.66 img/s fails 0
+predict 5200/5261 3.66 img/s fails 0
+logits -> /galaxus/work/runs/pdev4/dev_logits.npz
+features missing for 0 of 5261 images
+ORIENT predict: live 5261, table-less zero fallbacks 0
+PREDICT done 5261 rows, 0 fallbacks, 3.66 img/s -> /galaxus/work/runs/pdev4/dev_pred.csv

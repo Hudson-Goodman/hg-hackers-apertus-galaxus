@@ -1,0 +1,10 @@
+features: 11876 images, formatter full
+vision tokenizer dtypes ['torch.float32']
+train pool 9505 holdout 2371
+ep 0 step 20 loss 1.551 0.67s/it lr 9.1e-06 peak 36.0GiB
+ep 0 step 40 loss 1.252 0.64s/it lr 1.8e-05 peak 36.5GiB
+ep 0 step 60 loss 1.263 0.63s/it lr 1.8e-05 peak 37.0GiB
+ep 0 step 80 loss 1.095 0.63s/it lr 2.7e-05 peak 37.0GiB
+ep 0 step 100 loss 0.943 0.63s/it lr 3.6e-05 peak 37.0GiB
+ep 0 step 120 loss 0.813 0.63s/it lr 3.6e-05 peak 37.0GiB
+done 75.02571511268616

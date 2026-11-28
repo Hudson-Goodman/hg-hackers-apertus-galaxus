@@ -1,0 +1,21 @@
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+orient cues: 11876 images, 58 numbers
+features: 11876 images, formatter full
+[transformers] CUDA-fused xIELU not available (No module named 'xielu') – falling back to a Python version.
+For CUDA xIELU (experimental), `pip install git+https://github.com/nickjbrowning/XIELU`
+
+vision tokenizer dtypes ['torch.float32']
+trainable params: 79,691,776 || all params: 8,979,040,930 || trainable%: 0.8875
+train pool 9505 holdout 2371
+/galaxus/code/galaxus/src/galaxus/train.py:554: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  tot = tot + loss / (len(P.DIMS) if a.loss_norm == "fixed" else n) / a.ga; run.append(float(loss) / n)
+ep 0 step 20 loss 1.551 0.67s/it lr 9.1e-06 peak 36.0GiB
+ep 0 step 40 loss 1.252 0.64s/it lr 1.8e-05 peak 36.5GiB
+ep 0 step 60 loss 1.263 0.63s/it lr 1.8e-05 peak 37.0GiB
+ep 0 step 80 loss 1.095 0.63s/it lr 2.7e-05 peak 37.0GiB
+ep 0 step 100 loss 0.943 0.63s/it lr 3.6e-05 peak 37.0GiB
+ep 0 step 120 loss 0.813 0.63s/it lr 3.6e-05 peak 37.0GiB
+done 75.02571511268616
+smoke_b2_nogc exit 0 wall 103 s

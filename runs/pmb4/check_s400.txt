@@ -1,0 +1,22 @@
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+orient cues: 11876 images, 58 numbers
+features: 11876 images, formatter full
+[transformers] CUDA-fused xIELU not available (No module named 'xielu') – falling back to a Python version.
+For CUDA xIELU (experimental), `pip install git+https://github.com/nickjbrowning/XIELU`
+
+Loading weights:   0%|          | 0/924 [00:00<?, ?it/s][A
+Loading weights:  29%|██▉       | 268/924 [00:01<00:02, 267.71it/s][A
+Loading weights:  58%|█████▊    | 536/924 [00:02<00:01, 211.35it/s][A
+Loading weights:  94%|█████████▍| 873/924 [00:03<00:00, 261.10it/s][ALoading weights: 100%|██████████| 924/924 [00:03<00:00, 258.50it/s]
+vision tokenizer dtypes ['torch.float32']
+trainable params: 39,845,888 || all params: 8,939,195,042 || trainable%: 0.4457
+train pool 11667 holdout 209
+loaded /galaxus/work/runs/pmb4 s400
+EVAL loaded_s400 {"subject": 0.456, "background": 0.831, "perspective": 0.182, "individuals": 0.978, "text_classification": 0.451, "text_language": 0.555, "mean": 0.575} img/s 1.90
+/galaxus/code/galaxus/src/galaxus/train.py:315: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  if OC is not None: log(f"ORIENT {tag} gate {float(ptr.gate_o[0]):.4f} missing cues so far {OC.misses}")  # orient: how much the head uses it
+ORIENT loaded_s400 gate 0.0048 missing cues so far 0
+logits -> /galaxus/work/runs/pmb4/check_s400/val_logits_loaded_s400.npz
+features missing for 0 prompts so far

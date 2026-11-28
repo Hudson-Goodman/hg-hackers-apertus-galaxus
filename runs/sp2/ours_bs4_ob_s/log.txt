@@ -1,0 +1,14 @@
+features: 5261 images, formatter full
+vision tokenizer dtypes ['torch.float32']
+train pool 11576 holdout 300
+loaded /galaxus/work/runs/pmb6 ep0
+LoRA merged into the bf16 weights
+--sort_len: 401 rows ordered by aspect ratio and prompt length
+predict 100/401 4.41 img/s fails 0
+predict 200/401 4.52 img/s fails 0
+predict 300/401 4.52 img/s fails 0
+predict 400/401 4.54 img/s fails 0
+logits -> /galaxus/work/runs/sp2/ours_bs4_ob_s/dev401_logits.npz
+features missing for 0 of 401 images
+ORIENT predict: live 401, table-less zero fallbacks 0
+PREDICT done 401 rows, 0 fallbacks, 4.53 img/s -> /galaxus/work/runs/sp2/ours_bs4_ob_s/pred.csv

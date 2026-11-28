@@ -1,0 +1,33 @@
+=== 1. QUALITY (macro F1, scored cells only) ===
+ours, full holdout (2371 images): subject 0.826 backgrou 0.933 perspect 0.766 individu 0.978 text_cla 0.799 text_lan 0.815 | MEAN 0.853
+zero-shot images found in our holdout: 401 of 401
+ours,      same 401 images: subject 0.781 backgrou 0.920 perspect 0.679 individu 0.989 text_cla 0.826 text_lan 0.796 | MEAN 0.832
+zero-shot, same 401 images: subject 0.300 backgrou 0.580 perspect 0.104 individu 0.761 text_cla 0.406 text_lan 0.237 | MEAN 0.398
+paired bootstrap (1000x over images): ours - zero-shot mean F1 = +0.434, 95% CI [+0.374, +0.469]
+organisers' reference (their own split, not ours): finetuned Qwen 3.5 9B dev 0.917 / notebook holdout 0.899 (subj .875 bg .911 persp .859 indiv .989 textcls .842 lang .916); Gemini 4 Argon 0.834; Gemini 3.8 Flash 0.806
+
+=== 2. CONFIDENCE: calibration per question (scored holdout cells) ===
+subject              n=2222 acc 0.902 | ECE T=1: 0.055 -> per-question T (2-fold CV): 0.010 | T(all)=1.86 | mean conf T=1 0.957
+background           n=1932 acc 0.972 | ECE T=1: 0.016 -> per-question T (2-fold CV): 0.006 | T(all)=1.75 | mean conf T=1 0.988
+perspective          n=1510 acc 0.807 | ECE T=1: 0.071 -> per-question T (2-fold CV): 0.028 | T(all)=1.60 | mean conf T=1 0.877
+individuals          n=1936 acc 0.995 | ECE T=1: 0.004 -> per-question T (2-fold CV): 0.002 | T(all)=1.65 | mean conf T=1 0.998
+text_classification  n=2138 acc 0.955 | ECE T=1: 0.025 -> per-question T (2-fold CV): 0.012 | T(all)=1.70 | mean conf T=1 0.979
+text_language        n=1023 acc 0.905 | ECE T=1: 0.058 -> per-question T (2-fold CV): 0.019 | T(all)=1.75 | mean conf T=1 0.960
+per-question temperatures (fitted on the whole holdout) -> runs/evidence_pmb6/temps.json
+accuracy by normalised entropy band (T=1): does the entropy flag the errors?
+  subject              H[0.0,0.1) n=1892 acc 0.96 | H[0.1,0.3) n= 251 acc 0.62 | H[0.3,0.5) n=  70 acc 0.36 | H[0.5,1.0) n=   9 acc 0.22
+  background           H[0.0,0.1) n=1823 acc 0.99 | H[0.1,0.3) n=  41 acc 0.93 | H[0.3,0.5) n=  23 acc 0.65 | H[0.5,1.0) n=  45 acc 0.42
+  perspective          H[0.0,0.1) n= 839 acc 0.95 | H[0.1,0.3) n= 371 acc 0.73 | H[0.3,0.5) n= 229 acc 0.52 | H[0.5,1.0) n=  71 acc 0.37
+  individuals          H[0.0,0.1) n=1903 acc 1.00 | H[0.1,0.3) n=  16 acc 0.81 | H[0.3,0.5) n=   5 acc 1.00 | H[0.5,1.0) n=  12 acc 0.58
+  text_classification  H[0.0,0.1) n=1941 acc 0.99 | H[0.1,0.3) n= 110 acc 0.77 | H[0.3,0.5) n=  74 acc 0.51 | H[0.5,1.0) n=  13 acc 0.08
+  text_language        H[0.0,0.1) n= 842 acc 0.97 | H[0.1,0.3) n= 110 acc 0.69 | H[0.3,0.5) n=  59 acc 0.47 | H[0.5,1.0) n=  12 acc 0.67
+
+=== 3. TRAINING-LABEL AUDIT on the unseen holdout (T=1; A: H_norm >= 0.5, B: p(pred) >= 0.9 and pred != label) ===
+subject              scored 2222 | A low-confidence    9 (0.4%) | B confident disagreement   84 (3.8%)
+background           scored 1932 | A low-confidence   45 (2.3%) | B confident disagreement   20 (1.0%)
+perspective          scored 1510 | A low-confidence   71 (4.7%) | B confident disagreement   61 (4.0%)
+individuals          scored 1936 | A low-confidence   12 (0.6%) | B confident disagreement    5 (0.3%)
+text_classification  scored 2138 | A low-confidence   13 (0.6%) | B confident disagreement   36 (1.7%)
+text_language        scored 1023 | A low-confidence   12 (1.2%) | B confident disagreement   40 (3.9%)
+408 flagged cells in total (sum of A + B above).
+(Per-image audit rows stripped from public repository; aggregate counts only.)

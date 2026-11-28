@@ -1,0 +1,21 @@
+model swiss-ai/Apertus-v1.5-8B vision tokenizer ['torch.float32']
+holdout images 401
+gen 25/401 1.08 s/img
+gen 50/401 1.04 s/img
+gen 75/401 1.03 s/img
+gen 100/401 1.02 s/img
+gen 125/401 1.05 s/img
+gen 150/401 1.05 s/img
+gen 175/401 1.05 s/img
+gen 200/401 1.04 s/img
+gen 225/401 1.05 s/img
+gen 250/401 1.06 s/img
+gen 275/401 1.06 s/img
+gen 300/401 1.05 s/img
+gen 325/401 1.05 s/img
+gen 350/401 1.06 s/img
+gen 375/401 1.06 s/img
+gen 400/401 1.06 s/img
+ZEROSHOT bs1 {"n": 401, "s_per_img_mean": 1.0582199340449308, "s_per_img_median": 0.8775668144226074, "img_per_s_bs1": 0.9449831437002029, "prompt_tokens_mean": 825.3067331670823, "gen_tokens_mean": 29.30423940149626, "peak_gib": 17.7, "macro_f1": {"subject": 0.30008868090819385, "background": 0.5803280583639302, "perspective": 0.10424459750775542, "individuals": 0.7610248447204969, "text_classification": 0.40633847875745827, "text_language": 0.23655569782330346, "mean": 0.3980967263468564}, "unparsed_cells": {"subject": 0, "background": 0, "perspective": 0, "individuals": 0, "text_classification": 3, "text_language": 8}}
+ZEROSHOT batched {"bs": 8, "images": 32, "img_per_s": 2.64}
+done -> /galaxus/work/runs/zs1

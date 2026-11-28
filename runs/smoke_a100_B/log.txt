@@ -1,0 +1,3 @@
+features: 11876 images, formatter full
+vision tokenizer dtypes ['torch.float32']
+train pool 9505 holdout 2371

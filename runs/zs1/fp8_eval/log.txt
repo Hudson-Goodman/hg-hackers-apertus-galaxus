@@ -1,0 +1,10 @@
+features: 11876 images, formatter full
+vision tokenizer dtypes ['torch.float32']
+train pool 9505 holdout 2371
+loaded /galaxus/work/runs/pmb5 ep0
+LoRA merged into the bf16 weights
+FP8: converted 192 decoder projections to e4m3 (per-channel weights, per-token activations)
+EVAL loaded_ep0 {"subject": 0.82, "background": 0.93, "perspective": 0.728, "individuals": 0.978, "text_classification": 0.802, "text_language": 0.826, "mean": 0.847} img/s 3.17
+ORIENT loaded_ep0 gate 0.0840 missing cues so far 0
+logits -> /galaxus/work/runs/zs1/fp8_eval/val_logits_loaded_ep0.npz
+features missing for 0 prompts so far

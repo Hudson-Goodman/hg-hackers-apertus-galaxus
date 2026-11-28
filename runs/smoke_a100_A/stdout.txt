@@ -1,0 +1,42 @@
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+orient cues: 11876 images, 58 numbers
+features: 11876 images, formatter full
+
+
+
+
+
+tokenizer.json: reconstructing file: 100%|██████████| 44.0MB / 44.0MB, 4.21MB/s  
+
+
+
+
+For CUDA xIELU (experimental), `pip install git+https://github.com/nickjbrowning/XIELU`
+Download complete: ██████████| 16.1GB, 1.18GB/s  
+Reconstruction complete: 100%|██████████| 18.4GB / 18.4GB, 1.30GB/s  
+
+
+vision tokenizer dtypes ['torch.float32']
+trainable params: 39,845,888 || all params: 8,939,195,042 || trainable%: 0.4457
+train pool 9505 holdout 2371
+loaded /galaxus/work/runs/pmb6 ep0
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/galaxus/code/galaxus/src/galaxus/train.py:554: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  tot = tot + loss / (len(P.DIMS) if a.loss_norm == "fixed" else n) / a.ga; run.append(float(loss) / n)
+ep 0 step 20 loss 0.422 0.61s/it lr 1.9e-06 peak 21.0GiB
+ep 0 step 40 loss 0.403 0.58s/it lr 3.8e-06 peak 21.2GiB
+ep 0 step 60 loss 0.414 0.59s/it lr 5.1e-06 peak 21.7GiB
+ep 0 step 80 loss 0.366 0.58s/it lr 7.0e-06 peak 21.7GiB
+ep 0 step 100 loss 0.414 0.58s/it lr 8.3e-06 peak 21.7GiB
+ep 0 step 120 loss 0.296 0.58s/it lr 1.0e-05 peak 21.7GiB
+[transformers] The channel dimension is ambiguous. Got image shape torch.Size([3, 1, 1]). Assuming channels are the first dimension. Use the [input_data_format](https://huggingface.co/docs/transformers/main/internal/image_processing_utils#transformers.image_transforms.rescale.input_data_format) parameter to assign the channel dimension.
+ep 0 step 140 loss 0.342 0.58s/it lr 1.1e-05 peak 21.7GiB
+ep 0 step 160 loss 0.337 0.58s/it lr 1.3e-05 peak 21.7GiB
+ep 0 step 180 loss 0.328 0.58s/it lr 1.5e-05 peak 21.7GiB
+ep 0 step 200 loss 0.359 0.58s/it lr 1.7e-05 peak 21.7GiB
+ep 0 step 220 loss 0.338 0.58s/it lr 1.8e-05 peak 21.7GiB
+ep 0 step 240 loss 0.241 0.57s/it lr 2.0e-05 peak 21.7GiB
+done 137.9092574119568
+train wall 187 s

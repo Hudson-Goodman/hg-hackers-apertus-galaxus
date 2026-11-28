@@ -1,0 +1,6 @@
+features: 11876 images, formatter full
+vision tokenizer dtypes ['torch.float32']
+train pool 9505 holdout 2371
+loaded /galaxus/work/runs/pmb6 ep0
+ep 0 step 20 loss 0.422 0.47s/it lr 1.9e-06 peak 71.6GiB
+ep 0 step 40 loss 0.403 0.45s/it lr 3.8e-06 peak 73.0GiB

@@ -1,0 +1,8 @@
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+orient cues: 11876 images, 58 numbers
+Traceback (most recent call last):
+  File "/galaxus/code/galaxus/src/galaxus/train.py", line 73, in <module>
+    assert a.ga % a.bs == 0 and (not a.save_every or a.save_every % a.bs == 0), "--bs must divide --ga and --save_every"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: --bs must divide --ga and --save_every

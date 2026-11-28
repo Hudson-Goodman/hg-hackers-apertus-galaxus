@@ -1,0 +1,1 @@
+dev predict wall 1547 s for 5261 images = 3.4 img/s (includes model load)

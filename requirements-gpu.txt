@@ -1,0 +1,12 @@
+# GPU pod (Linux x86_64, CUDA 12.x driver): everything in requirements.txt plus training/serving extras.
+# If the pod image already ships a CUDA build of torch, install with `--no-deps` for torch or drop the torch pins.
+-r requirements.txt
+lingua-language-detector==2.2.0   # also pinned in requirements.txt: the OCR language hint (src/features.py)
+bitsandbytes==0.50.2        # optional: --optimizer adamw8bit
+hf_transfer==0.1.9          # fast weight download: export HF_HUB_ENABLE_HF_TRANSFER=1
+kaggle==2.2.5               # competition data download on the pod
+einops                      # orient_cue.py --model v2
+# Optional, measured in benchmark_apertus.py / predict.py before adopting:
+# onnxruntime-gpu==1.32.0   # RapidOCR det/rec on the GPU if CPU OCR becomes the bottleneck
+#   (swap, do not add: `pip uninstall -y onnxruntime && pip install onnxruntime-gpu==1.32.0`, then predict.py --ocr-gpu)
+# xielu @ git+https://github.com/nickjbrowning/XIELU   # fused CUDA xIELU (experimental, per the transformers warning)

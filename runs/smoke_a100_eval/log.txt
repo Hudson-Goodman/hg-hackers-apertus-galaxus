@@ -1,0 +1,9 @@
+features: 11876 images, formatter full
+vision tokenizer dtypes ['torch.float32']
+train pool 11475 holdout 401
+loaded /galaxus/work/runs/pmb6 ep0
+LoRA merged into the bf16 weights
+EVAL loaded_ep0 {"subject": 0.795, "background": 0.935, "perspective": 0.7, "individuals": 0.989, "text_classification": 0.826, "text_language": 0.79, "mean": 0.839} img/s 5.84
+ORIENT loaded_ep0 gate 0.0878 missing cues so far 0
+logits -> /galaxus/work/runs/smoke_a100_eval/val_logits_loaded_ep0.npz
+features missing for 0 prompts so far

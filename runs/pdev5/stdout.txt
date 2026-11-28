@@ -1,0 +1,145 @@
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+orient cues: 11876 images, 58 numbers
+
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:   0%|          |  0.00B / 5.05GB            [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes:           |  0.00B            
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:   0%|          | 16.8kB / 5.05GB            [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ▌         |  274MB, 22.0MB/s  demo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: █▍        |  717MB, 61.2MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:  17%|█▋        |  840MB / 5.05GB, 12.9MB/s  [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ██▌       | 1.31GB,  108MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:  31%|███▏      | 1.59GB / 5.05GB,  123MB/s  [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ███▌      | 1.79GB,  142MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:  43%|████▎     | 2.17GB / 5.05GB,  163MB/s  [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ████▋     | 2.36GB,  166MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:  58%|█████▊    | 2.91GB / 5.05GB,  214MB/s  [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ███████▎  | 3.69GB,  264MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:  87%|████████▋ | 4.39GB / 5.05GB,  312MB/s  [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: █████████▌| 4.80GB,  342MB/s  demo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ██████████| 4.80GB,  340MB/s  demo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ██████████| 4.80GB,  340MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file: 100%|██████████| 5.05GB / 5.05GB,  368MB/s  
+features: 5261 images, formatter full
+
+processor_config.json:   0%|          | 0.00/763 [00:00<?, ?B/s][Aprocessor_config.json: 100%|██████████| 763/763 [00:00<00:00, 3.93MB/s]
+
+chat_template.jinja:   0%|          | 0.00/16.6k [00:00<?, ?B/s][Achat_template.jinja: 100%|██████████| 16.6k/16.6k [00:00<00:00, 64.7MB/s]
+
+config.json:   0%|          | 0.00/2.61k [00:00<?, ?B/s][Aconfig.json: 100%|██████████| 2.61k/2.61k [00:00<00:00, 15.9MB/s]
+
+tokenizer_config.json:   0%|          | 0.00/2.03k [00:00<?, ?B/s][Atokenizer_config.json: 100%|██████████| 2.03k/2.03k [00:00<00:00, 13.8MB/s]
+
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 44.0MB            [Atokenizer.json: downloading bytes:           |  0.00B            tokenizer.json: downloading bytes: ██████████| 5.93MB,  587kB/s  tokenizer.json: downloading bytes: ██████████| 5.93MB,  587kB/s  
+tokenizer.json: reconstructing file: 100%|██████████| 44.0MB / 44.0MB, 4.35MB/s  
+
+special_tokens_map.json:   0%|          | 0.00/552 [00:00<?, ?B/s][Aspecial_tokens_map.json: 100%|██████████| 552/552 [00:00<00:00, 3.17MB/s]
+
+model.safetensors.index.json:   0%|          | 0.00/100k [00:00<?, ?B/s][Amodel.safetensors.index.json: 100%|██████████| 100k/100k [00:00<00:00, 41.2MB/s]
+
+Downloading bytes:           |  0.00B            [A
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 8.72GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 8.72GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 13.4GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 17.2GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 17.5GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 18.4GB            [A
+Downloading bytes: ▌         | 1.07GB,   ???B/s  [A
+Reconstructing (incomplete total...):   3%|▎         |  471MB / 18.4GB,   ???B/s  [A
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:09,  1.91s/it][A
+Downloading bytes: █▍        | 2.63GB,  996MB/s  [A
+Reconstructing (incomplete total...):  12%|█▏        | 2.21GB / 18.4GB,  440MB/s  [A
+Downloading bytes: ██▎       | 4.31GB, 1.30GB/s  [A
+Reconstructing (incomplete total...):  21%|██        | 3.82GB / 18.4GB, 1.13GB/s  [A
+Downloading bytes: ███▏      | 5.86GB, 1.42GB/s  [A
+Fetching 6 files:  33%|███▎      | 2/6 [00:04<00:09,  2.26s/it][A
+Reconstructing (incomplete total...):  28%|██▊       | 5.12GB / 18.4GB, 1.27GB/s  [A
+Downloading bytes: ████      | 7.42GB, 1.45GB/s  [A
+Downloading bytes: ████▉     | 9.00GB, 1.48GB/s  [A
+Downloading bytes: █████▋    | 10.5GB, 1.51GB/s  [A
+Reconstructing (incomplete total...):  35%|███▌      | 6.48GB / 18.4GB,  975MB/s  [A
+Downloading bytes: ██████▌   | 12.1GB, 1.51GB/s  [A
+Reconstructing (incomplete total...):  40%|████      | 7.37GB / 18.4GB,  258MB/s  [A
+Downloading bytes: ██████▉   | 12.7GB,  394MB/s  [A
+Reconstructing (incomplete total...):  48%|████▊     | 8.79GB / 18.4GB,  232MB/s  [A
+Downloading bytes: ███████▌  | 13.9GB,  298MB/s  [A
+Downloading bytes: ████████  | 14.9GB,  362MB/s  [A
+Downloading bytes: ████████▎ | 15.4GB,  275MB/s  [A
+Reconstructing (incomplete total...):  52%|█████▏    | 9.59GB / 18.4GB,  328MB/s  [A
+Reconstructing (incomplete total...):  53%|█████▎    | 9.67GB / 18.4GB,  328MB/s  [A
+Downloading bytes: ████████▎ | 15.4GB,  275MB/s  [A
+Reconstructing (incomplete total...):  53%|█████▎    | 9.72GB / 18.4GB,  125MB/s  [A
+Downloading bytes: ████████▍ | 15.5GB,  133MB/s  [A
+Reconstructing (incomplete total...):  62%|██████▏   | 11.4GB / 18.4GB,  121MB/s  [A
+Downloading bytes: ████████▊ | 16.1GB,  128MB/s  [A
+Reconstructing (incomplete total...):  70%|███████   | 12.9GB / 18.4GB,  147MB/s  [A
+Fetching 6 files:  50%|█████     | 3/6 [00:57<01:16, 25.57s/it][A
+Reconstructing (incomplete total...):  81%|████████  | 14.9GB / 18.4GB,  195MB/s  [A
+Fetching 6 files:  67%|██████▋   | 4/6 [00:59<00:32, 16.08s/it][A
+Reconstructing (incomplete total...):  89%|████████▉ | 16.4GB / 18.4GB,  297MB/s  [A
+Fetching 6 files:  83%|████████▎ | 5/6 [01:06<00:13, 13.06s/it][A
+Reconstructing (incomplete total...): 100%|██████████| 18.4GB / 18.4GB,  260MB/s  [A
+Fetching 6 files: 100%|██████████| 6/6 [01:10<00:00,  9.92s/it][AFetching 6 files: 100%|██████████| 6/6 [01:10<00:00, 11.80s/it]
+
+Downloading bytes: ██████████| 16.1GB,  104MB/s  [A
+Download complete: ██████████| 16.1GB,  104MB/s  [A
+Reconstruction complete: 100%|██████████| 18.4GB / 18.4GB,  315MB/s               [A[transformers] CUDA-fused xIELU not available (No module named 'xielu') – falling back to a Python version.
+For CUDA xIELU (experimental), `pip install git+https://github.com/nickjbrowning/XIELU`
+Download complete: ██████████| 16.1GB,  104MB/s  
+Reconstruction complete: 100%|██████████| 18.4GB / 18.4GB,  315MB/s  
+
+
+generation_config.json:   0%|          | 0.00/157 [00:00<?, ?B/s][Ageneration_config.json: 100%|██████████| 157/157 [00:00<00:00, 1.00MB/s]
+vision tokenizer dtypes ['torch.float32']
+trainable params: 39,845,888 || all params: 8,939,195,042 || trainable%: 0.4457
+train pool 11576 holdout 300
+loaded /galaxus/work/runs/pmb5 ep0
+LoRA merged into the bf16 weights
+predict 100/5261 3.65 img/s fails 0
+predict 200/5261 3.67 img/s fails 0
+predict 300/5261 3.71 img/s fails 0
+predict 400/5261 3.72 img/s fails 0
+predict 500/5261 3.73 img/s fails 0
+predict 600/5261 3.73 img/s fails 0
+predict 700/5261 3.73 img/s fails 0
+predict 800/5261 3.73 img/s fails 0
+predict 900/5261 3.73 img/s fails 0
+[transformers] The channel dimension is ambiguous. Got image shape torch.Size([3, 3, 3]). Assuming channels are the first dimension. Use the [input_data_format](https://huggingface.co/docs/transformers/main/internal/image_processing_utils#transformers.image_transforms.rescale.input_data_format) parameter to assign the channel dimension.
+predict 1000/5261 3.73 img/s fails 0
+predict 1100/5261 3.71 img/s fails 0
+predict 1200/5261 3.70 img/s fails 0
+predict 1300/5261 3.69 img/s fails 0
+predict 1400/5261 3.69 img/s fails 0
+predict 1500/5261 3.68 img/s fails 0
+predict 1600/5261 3.68 img/s fails 0
+predict 1700/5261 3.68 img/s fails 0
+predict 1800/5261 3.68 img/s fails 0
+predict 1900/5261 3.68 img/s fails 0
+predict 2000/5261 3.67 img/s fails 0
+predict 2100/5261 3.67 img/s fails 0
+predict 2200/5261 3.66 img/s fails 0
+predict 2300/5261 3.66 img/s fails 0
+predict 2400/5261 3.66 img/s fails 0
+predict 2500/5261 3.65 img/s fails 0
+predict 2600/5261 3.65 img/s fails 0
+predict 2700/5261 3.64 img/s fails 0
+predict 2800/5261 3.64 img/s fails 0
+predict 2900/5261 3.63 img/s fails 0
+predict 3000/5261 3.63 img/s fails 0
+predict 3100/5261 3.63 img/s fails 0
+predict 3200/5261 3.63 img/s fails 0
+predict 3300/5261 3.63 img/s fails 0
+predict 3400/5261 3.63 img/s fails 0
+predict 3500/5261 3.63 img/s fails 0
+predict 3600/5261 3.63 img/s fails 0
+predict 3700/5261 3.63 img/s fails 0
+predict 3800/5261 3.63 img/s fails 0
+predict 3900/5261 3.63 img/s fails 0
+predict 4000/5261 3.63 img/s fails 0
+predict 4100/5261 3.63 img/s fails 0
+predict 4200/5261 3.63 img/s fails 0
+predict 4300/5261 3.62 img/s fails 0
+predict 4400/5261 3.62 img/s fails 0
+predict 4500/5261 3.62 img/s fails 0
+predict 4600/5261 3.62 img/s fails 0
+predict 4700/5261 3.62 img/s fails 0
+predict 4800/5261 3.63 img/s fails 0
+predict 4900/5261 3.63 img/s fails 0
+predict 5000/5261 3.63 img/s fails 0
+predict 5100/5261 3.62 img/s fails 0
+predict 5200/5261 3.62 img/s fails 0
+logits -> /galaxus/work/runs/pdev5/dev_logits.npz
+features missing for 0 of 5261 images
+ORIENT predict: live 5261, table-less zero fallbacks 0
+PREDICT done 5261 rows, 0 fallbacks, 3.62 img/s -> /galaxus/work/runs/pdev5/dev_pred.csv

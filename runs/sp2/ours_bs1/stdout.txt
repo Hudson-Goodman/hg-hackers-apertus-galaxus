@@ -1,0 +1,108 @@
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+orient cues: 11876 images, 58 numbers
+
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:   0%|          |  0.00B / 5.05GB            [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes:           |  0.00B            demo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ▍         |  230MB, 17.1MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:   1%|▏         | 67.3MB / 5.05GB            [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: █▍        |  730MB, 62.0MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:  16%|█▌        |  785MB / 5.05GB, 55.9MB/s  [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ██▊       | 1.42GB,  116MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:  32%|███▏      | 1.62GB / 5.05GB,  122MB/s  [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ███▉      | 1.97GB,  154MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:  45%|████▌     | 2.29GB / 5.05GB,  165MB/s  [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: █████     | 2.57GB,  188MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file:  64%|██████▍   | 3.25GB / 5.05GB,  225MB/s  [Ademo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ███████▊  | 3.95GB,  285MB/s  demo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ██████████| 4.80GB,  340MB/s  demo_ckpts/rotmod_realrotaug_best.pt: downloading bytes: ██████████| 4.80GB,  340MB/s  
+demo_ckpts/rotmod_realrotaug_best.pt: reconstructing file: 100%|██████████| 5.05GB / 5.05GB,  370MB/s  
+features: 5261 images, formatter full
+
+processor_config.json:   0%|          | 0.00/763 [00:00<?, ?B/s][Aprocessor_config.json: 100%|██████████| 763/763 [00:00<00:00, 6.38MB/s]
+
+chat_template.jinja:   0%|          | 0.00/16.6k [00:00<?, ?B/s][Achat_template.jinja: 100%|██████████| 16.6k/16.6k [00:00<00:00, 85.4MB/s]
+
+config.json:   0%|          | 0.00/2.61k [00:00<?, ?B/s][Aconfig.json: 100%|██████████| 2.61k/2.61k [00:00<00:00, 19.8MB/s]
+
+tokenizer_config.json:   0%|          | 0.00/2.03k [00:00<?, ?B/s][Atokenizer_config.json: 100%|██████████| 2.03k/2.03k [00:00<00:00, 13.6MB/s]
+
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 44.0MB            [Atokenizer.json: downloading bytes:           |  0.00B            tokenizer.json: downloading bytes: ██████████| 5.93MB,  587kB/s  tokenizer.json: downloading bytes: ██████████| 5.93MB,  587kB/s  
+tokenizer.json: reconstructing file: 100%|██████████| 44.0MB / 44.0MB, 4.36MB/s  
+
+special_tokens_map.json:   0%|          | 0.00/552 [00:00<?, ?B/s][Aspecial_tokens_map.json: 100%|██████████| 552/552 [00:00<00:00, 4.18MB/s]
+
+model.safetensors.index.json:   0%|          | 0.00/100k [00:00<?, ?B/s][Amodel.safetensors.index.json: 100%|██████████| 100k/100k [00:00<00:00, 138MB/s]
+
+Downloading bytes:           |  0.00B            [A
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s][A
+Reconstructing (incomplete total...):   0%|          |  0.00B /  873MB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 5.57GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 9.60GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 18.1GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 18.1GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 18.4GB            [A
+Reconstructing (incomplete total...):   1%|          |  134MB / 18.4GB,   ???B/s  [A
+Downloading bytes: ▌         |  939MB,   ???B/s  [A
+Reconstructing (incomplete total...):   1%|▏         |  268MB / 18.4GB,  203MB/s  [A
+Downloading bytes: ▌         |  957MB,  871MB/s  [A
+Reconstructing (incomplete total...):   1%|▏         |  268MB / 18.4GB,  203MB/s  [A
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:05,  1.16s/it][A
+Downloading bytes: █▏        | 2.24GB,  871MB/s  [A
+Reconstructing (incomplete total...):  11%|█         | 2.05GB / 18.4GB,  203MB/s  [A
+Downloading bytes: █▉        | 3.59GB, 1.04GB/s  [A
+Reconstructing (incomplete total...):  17%|█▋        | 3.17GB / 18.4GB,  739MB/s  [A
+Downloading bytes: ██▋       | 5.01GB, 1.16GB/s  [A
+Reconstructing (incomplete total...):  22%|██▏       | 4.09GB / 18.4GB,  857MB/s  [A
+Downloading bytes: ███▍      | 6.44GB, 1.24GB/s  [A
+Reconstructing (incomplete total...):  28%|██▊       | 5.10GB / 18.4GB,  875MB/s  [A
+Fetching 6 files:  33%|███▎      | 2/6 [00:06<00:13,  3.38s/it][A
+Downloading bytes: ████▏     | 7.73GB, 1.28GB/s  [A
+Reconstructing (incomplete total...):  33%|███▎      | 6.13GB / 18.4GB,  903MB/s  [A
+Downloading bytes: █████     | 9.21GB, 1.28GB/s  [A
+Downloading bytes: █████▊    | 10.7GB, 1.33GB/s  [A
+Downloading bytes: █████▊    | 10.7GB, 1.39GB/s  [A
+Downloading bytes: ██████▌   | 12.1GB, 1.39GB/s  [A
+Reconstructing (incomplete total...):  40%|███▉      | 7.27GB / 18.4GB,  786MB/s  [A
+Reconstructing (incomplete total...):  40%|████      | 7.38GB / 18.4GB,  206MB/s  [A
+Downloading bytes: ███████▎  | 13.5GB, 1.38GB/s  [A
+Downloading bytes: ███████▍  | 13.6GB,  285MB/s  [A
+Reconstructing (incomplete total...):  42%|████▏     | 7.79GB / 18.4GB,  177MB/s  [A
+Reconstructing (incomplete total...):  43%|████▎     | 7.83GB / 18.4GB,  177MB/s  [A
+Reconstructing (incomplete total...):  43%|████▎     | 7.91GB / 18.4GB,  105MB/s  [A
+Reconstructing (incomplete total...):  54%|█████▎    | 9.88GB / 18.4GB, 98.3MB/s  [A
+Reconstructing (incomplete total...):  54%|█████▍    | 9.89GB / 18.4GB,  196MB/s  [A
+Downloading bytes: ███████▊  | 14.3GB,  248MB/s  [A
+Downloading bytes: ███████▊  | 14.5GB,  248MB/s  [A
+Downloading bytes: ████████▌ | 15.7GB,  117MB/s  [A
+Reconstructing (incomplete total...):  64%|██████▍   | 11.8GB / 18.4GB,  196MB/s  [A
+Reconstructing (incomplete total...):  73%|███████▎  | 13.4GB / 18.4GB,  228MB/s  [A
+Fetching 6 files:  50%|█████     | 3/6 [00:55<01:13, 24.52s/it][A
+Reconstructing (incomplete total...):  79%|███████▉  | 14.5GB / 18.4GB,  249MB/s  [A
+Fetching 6 files:  67%|██████▋   | 4/6 [01:00<00:33, 16.74s/it][A
+Downloading bytes: ████████▊ | 16.1GB,  170MB/s  [A
+Reconstructing (incomplete total...):  88%|████████▊ | 16.1GB / 18.4GB,  231MB/s  [A
+Fetching 6 files:  83%|████████▎ | 5/6 [01:10<00:14, 14.12s/it][A
+Reconstructing (incomplete total...): 100%|██████████| 18.4GB / 18.4GB,  209MB/s  [A
+Fetching 6 files: 100%|██████████| 6/6 [01:11<00:00,  9.97s/it][AFetching 6 files: 100%|██████████| 6/6 [01:11<00:00, 12.00s/it]
+
+Downloading bytes: ██████████| 16.1GB,  170MB/s  [A
+Download complete: ██████████| 16.1GB,  170MB/s  [A
+Reconstruction complete: 100%|██████████| 18.4GB / 18.4GB,  307MB/s               [A[transformers] CUDA-fused xIELU not available (No module named 'xielu') – falling back to a Python version.
+For CUDA xIELU (experimental), `pip install git+https://github.com/nickjbrowning/XIELU`
+Download complete: ██████████| 16.1GB,  170MB/s  
+Reconstruction complete: 100%|██████████| 18.4GB / 18.4GB,  307MB/s  
+
+Loading weights:   0%|          | 0/924 [00:00<?, ?it/s][A
+Loading weights:   6%|▌         | 56/924 [00:01<00:15, 55.73it/s][A
+Loading weights:  25%|██▌       | 235/924 [00:02<00:05, 123.15it/s][A
+Loading weights:  39%|███▊      | 357/924 [00:03<00:04, 118.52it/s][A
+Loading weights:  51%|█████▏    | 475/924 [00:05<00:05, 85.60it/s] [ALoading weights: 100%|██████████| 924/924 [00:05<00:00, 158.92it/s]
+
+generation_config.json:   0%|          | 0.00/157 [00:00<?, ?B/s][Ageneration_config.json: 100%|██████████| 157/157 [00:00<00:00, 1.41MB/s]
+vision tokenizer dtypes ['torch.float32']
+trainable params: 39,845,888 || all params: 8,939,195,042 || trainable%: 0.4457
+train pool 11576 holdout 300
+loaded /galaxus/work/runs/pmb6 ep0
+LoRA merged into the bf16 weights
+predict 100/401 4.29 img/s fails 0
+predict 200/401 4.32 img/s fails 0
+predict 300/401 4.36 img/s fails 0
+predict 400/401 4.38 img/s fails 0
+logits -> /galaxus/work/runs/sp2/ours_bs1/dev401_logits.npz
+features missing for 0 of 401 images
+ORIENT predict: live 401, table-less zero fallbacks 0
+PREDICT done 401 rows, 0 fallbacks, 4.38 img/s -> /galaxus/work/runs/sp2/ours_bs1/pred.csv

@@ -1,0 +1,8 @@
+features: 11876 images, formatter full
+vision tokenizer dtypes ['torch.float32']
+train pool 11667 holdout 209
+loaded /galaxus/work/runs/pmb4 s400
+EVAL loaded_s400 {"subject": 0.456, "background": 0.831, "perspective": 0.182, "individuals": 0.978, "text_classification": 0.451, "text_language": 0.555, "mean": 0.575} img/s 1.90
+ORIENT loaded_s400 gate 0.0048 missing cues so far 0
+logits -> /galaxus/work/runs/pmb4/check_s400/val_logits_loaded_s400.npz
+features missing for 0 prompts so far

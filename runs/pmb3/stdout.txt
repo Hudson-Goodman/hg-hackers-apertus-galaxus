@@ -1,0 +1,150 @@
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+orient cues: 11876 images, 58 numbers
+features: 11876 images, formatter full
+
+processor_config.json:   0%|          | 0.00/763 [00:00<?, ?B/s][Aprocessor_config.json: 100%|██████████| 763/763 [00:00<00:00, 5.49MB/s]
+
+chat_template.jinja:   0%|          | 0.00/16.6k [00:00<?, ?B/s][Achat_template.jinja: 100%|██████████| 16.6k/16.6k [00:00<00:00, 64.2MB/s]
+
+config.json:   0%|          | 0.00/2.61k [00:00<?, ?B/s][Aconfig.json: 100%|██████████| 2.61k/2.61k [00:00<00:00, 22.0MB/s]
+
+tokenizer_config.json:   0%|          | 0.00/2.03k [00:00<?, ?B/s][Atokenizer_config.json: 100%|██████████| 2.03k/2.03k [00:00<00:00, 12.3MB/s]
+
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 44.0MB            [Atokenizer.json: downloading bytes:           |  0.00B            tokenizer.json: downloading bytes: ██████████| 5.93MB,  587kB/s  tokenizer.json: downloading bytes: ██████████| 5.93MB,  587kB/s  
+tokenizer.json: reconstructing file: 100%|██████████| 44.0MB / 44.0MB, 4.36MB/s  
+
+special_tokens_map.json:   0%|          | 0.00/552 [00:00<?, ?B/s][Aspecial_tokens_map.json: 100%|██████████| 552/552 [00:00<00:00, 3.66MB/s]
+
+model.safetensors.index.json:   0%|          | 0.00/100k [00:00<?, ?B/s][Amodel.safetensors.index.json: 100%|██████████| 100k/100k [00:00<00:00, 78.9MB/s]
+
+Downloading bytes:           |  0.00B            [A
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 8.73GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 8.73GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 12.8GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 12.8GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 17.5GB            [A
+Reconstructing (incomplete total...):   0%|          |  0.00B / 18.4GB            [A
+Downloading bytes: ▏         |  306MB,   ???B/s  [A
+Reconstructing (incomplete total...):   2%|▏         |  280MB / 18.4GB,   ???B/s  [A
+Downloading bytes: ▍         |  879MB,  288MB/s  [A
+Fetching 6 files:  17%|█▋        | 1/6 [00:02<00:10,  2.07s/it][A
+Reconstructing (incomplete total...):   5%|▌         |  955MB / 18.4GB,  263MB/s  [A
+Downloading bytes: ▉         | 1.62GB,  451MB/s  [A
+Reconstructing (incomplete total...):  10%|█         | 1.85GB / 18.4GB,  426MB/s  [A
+Downloading bytes: █▎        | 2.48GB,  583MB/s  [A
+Reconstructing (incomplete total...):  16%|█▌        | 2.88GB / 18.4GB,  620MB/s  [A
+Downloading bytes: █▉        | 3.65GB,  689MB/s  [A
+Reconstructing (incomplete total...):  21%|██▏       | 3.92GB / 18.4GB,  768MB/s  [A
+Fetching 6 files:  33%|███▎      | 2/6 [00:06<00:12,  3.18s/it][A
+Downloading bytes: ██▋       | 5.04GB,  855MB/s  [A
+Downloading bytes: ██▋       | 5.04GB, 1.11GB/s  [A
+Reconstructing (incomplete total...):  31%|███       | 5.66GB / 18.4GB,  855MB/s  [A
+Downloading bytes: ███▌      | 6.52GB, 1.11GB/s  [A
+Reconstructing (incomplete total...):  41%|████      | 7.52GB / 18.4GB, 1.14GB/s  [A
+Fetching 6 files:  50%|█████     | 3/6 [00:08<00:08,  2.78s/it][A
+Downloading bytes: ████▏     | 7.78GB, 1.21GB/s  [A
+Reconstructing (incomplete total...):  48%|████▊     | 8.87GB / 18.4GB, 1.19GB/s  [A
+Downloading bytes: ████▊     | 8.93GB, 1.08GB/s  [A
+Downloading bytes: █████▊    | 10.6GB, 1.08GB/s  [A
+Downloading bytes: ██████▋   | 12.4GB, 1.23GB/s  [A
+Downloading bytes: ███████▌  | 13.9GB, 1.38GB/s  [A
+Reconstructing (incomplete total...):  57%|█████▋    | 10.6GB / 18.4GB, 1.19GB/s  [A
+Downloading bytes: ████████▍ | 15.5GB, 1.43GB/s  [A
+Reconstructing (incomplete total...):  64%|██████▍   | 11.8GB / 18.4GB,  579MB/s  [A
+Downloading bytes: ████████▊ | 16.1GB, 1.02GB/s  [A
+Reconstructing (incomplete total...):  64%|██████▍   | 11.8GB / 18.4GB,  324MB/s  [A
+Reconstructing (incomplete total...):  73%|███████▎  | 13.4GB / 18.4GB,  324MB/s  [A
+Reconstructing (incomplete total...):  83%|████████▎ | 15.3GB / 18.4GB,  167MB/s  [A
+Fetching 6 files:  67%|██████▋   | 4/6 [00:44<00:31, 15.90s/it][A
+Reconstructing (incomplete total...):  92%|█████████▏| 16.9GB / 18.4GB,  231MB/s  [A
+Fetching 6 files:  83%|████████▎ | 5/6 [00:50<00:12, 12.56s/it][A
+Reconstructing (incomplete total...): 100%|██████████| 18.4GB / 18.4GB,  280MB/s  [A
+Fetching 6 files: 100%|██████████| 6/6 [00:52<00:00,  8.81s/it][AFetching 6 files: 100%|██████████| 6/6 [00:52<00:00,  8.75s/it]
+
+Downloading bytes: ██████████| 16.1GB, 1.02GB/s  [A
+Download complete: ██████████| 16.1GB, 1.02GB/s  [A
+Reconstruction complete: 100%|██████████| 18.4GB / 18.4GB,  285MB/s               [A[transformers] CUDA-fused xIELU not available (No module named 'xielu') – falling back to a Python version.
+For CUDA xIELU (experimental), `pip install git+https://github.com/nickjbrowning/XIELU`
+Download complete: ██████████| 16.1GB, 1.02GB/s  
+Reconstruction complete: 100%|██████████| 18.4GB / 18.4GB,  285MB/s  
+
+
+generation_config.json:   0%|          | 0.00/157 [00:00<?, ?B/s][Ageneration_config.json: 100%|██████████| 157/157 [00:00<00:00, 1.37MB/s]
+vision tokenizer dtypes ['torch.float32']
+trainable params: 39,845,888 || all params: 8,939,195,042 || trainable%: 0.4457
+train pool 9505 holdout 2371
+/galaxus/code/galaxus/src/galaxus/train.py:404: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  tot = tot + loss / (len(P.DIMS) if a.loss_norm == "fixed" else n) / a.ga; run.append(float(loss) / n)
+Traceback (most recent call last):
+  File "/galaxus/code/galaxus/src/galaxus/train.py", line 397, in <module>
+    for r, orders, lg in zip(rs, ords, option_scores_batch(rs, drops, ords)):
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/galaxus/code/galaxus/src/galaxus/train.py", line 243, in option_scores_batch
+    hs = backbone(**collate(items)).last_hidden_state
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/apertus1p5/modeling_apertus1p5.py", line 1135, in forward
+    outputs = self.language_model(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py", line 1040, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/utils/output_capturing.py", line 262, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/apertus1p5/modeling_apertus1p5.py", line 748, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_layers.py", line 109, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/apertus1p5/modeling_apertus1p5.py", line 581, in forward
+    hidden_states = self.mlp(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/apertus1p5/modeling_apertus1p5.py", line 378, in forward
+    return self.down_proj(self.act_fn(self.up_proj(x)))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/activations.py", line 321, in forward
+    return self._xielu_python(input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/activations.py", line 287, in _xielu_python
+    (torch.expm1(torch.min(x, self.eps)) - x) * alpha_n + self.beta * x,
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 82.00 MiB. GPU 0 has a total capacity of 44.44 GiB of which 18.38 MiB is free. Including non-PyTorch memory, this process has 44.42 GiB memory in use. Of the allocated memory 43.77 GiB is allocated by PyTorch, and 133.54 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+TRAIN FAILED
+train wall 74 s

@@ -5,7 +5,7 @@
 ### Hack Apertus x Galaxus: product image classification
 https://www.kaggle.com/competitions/hackapertus-galaxus
 
-`Add your team name`
+**Team: HG Hackers**
 
 Template repository for [Hack Apertus](https://hackapertus.ch/) submissions.
 Every project keeps the same layout, so organizers and judges find the same
@@ -26,6 +26,19 @@ finetuned Qwen 3.5 9B that does this today.
 
 The competition data never goes into this repository: no image files, csv files, labels or the passphrase.
 
+
+## Tracks in this repository
+
+Two pipelines live side by side and share data conventions (folds, prompt text, logits format) so their outputs can
+be blended:
+
+| Track | Where | What |
+|---|---|---|
+| Jevified Apertus pipeline | `src/`, `tests/`, `docs/` | frozen-code cache + heads, Phase D preprocessing (CV + OCR features, language hint), product-grouped folds, calibration, ensembling. Contract: [docs/PREPROCESSING_CONTRACT.md](docs/PREPROCESSING_CONTRACT.md), [docs/HEAD_INTERFACE.md](docs/HEAD_INTERFACE.md) |
+| Decision model (LoRA + pointer head) | `galaxus/`, `kaggle/` | Apertus 1.5 8B with LoRA scoring six multiple-choice blocks in one sequence, masked attention layout, pointer readout, Orient Anything perspective cue. See [galaxus/README.md](galaxus/README.md) |
+
+Both read the competition data from outside the repository; nothing derived from it (features, cues, logits,
+predictions) is committed. For running either track on Hugging Face GPU Jobs, see [docs/RUNNING_ON_HF.md](docs/RUNNING_ON_HF.md).
 
 ## 🔧 Resources & Tools
 

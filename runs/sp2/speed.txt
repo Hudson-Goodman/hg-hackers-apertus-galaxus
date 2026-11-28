@@ -1,0 +1,20 @@
+pod CPUs: 8
+onnxruntime CUDA provider listed: True | requested cuda: True
+OCR sessions actually run on: ['CUDAExecutionProvider', 'CUDAExecutionProvider', 'CUDAExecutionProvider']
+OCR GPU (sessions on ['CUDAExecutionProvider']) single process: 300 images in 48.5s = 6.18 img/s
+OCR GPU features.py workers=2: dev: 400 images in 36s = 11.1 img/s wall (2 workers); per image CV 15.0 ms median, OCR 129 ms median / 153 ms mean; 0 errors
+OCR GPU features.py workers=4: dev: 400 images in 22s = 18.2 img/s wall (4 workers); per image CV 16.3 ms median, OCR 144 ms median / 175 ms mean; 0 errors
+OCR GPU features.py workers=6: dev: 400 images in 19s = 20.9 img/s wall (6 workers); per image CV 19.9 ms median, OCR 180 ms median / 225 ms mean; 0 errors
+OURS bs1: wall 204 s incl. load | peak GPU mem 23.1 GiB | GPU util while loaded: mean 69% | PREDICT done 401 rows, 0 fallbacks, 4.38 img/s -> /galaxus/work/runs/sp2/ours_bs1/pred.csv
+OURS bs4_ob: wall 121 s incl. load | peak GPU mem 24.1 GiB | GPU util while loaded: mean 81% | PREDICT done 401 rows, 0 fallbacks, 4.49 img/s -> /galaxus/work/runs/sp2/ours_bs4_ob/pred.csv
+OURS bs4_ob_s: wall 116 s incl. load | peak GPU mem 24.1 GiB | GPU util while loaded: mean 82% | PREDICT done 401 rows, 0 fallbacks, 4.53 img/s -> /galaxus/work/runs/sp2/ours_bs4_ob_s/pred.csv
+OURS bs8_ob_s: wall 121 s incl. load | peak GPU mem 25.7 GiB | GPU util while loaded: mean 85% | PREDICT done 401 rows, 0 fallbacks, 4.27 img/s -> /galaxus/work/runs/sp2/ours_bs8_ob_s/pred.csv
+ours_bs16_ob_s FAILED
+OURS bs16_ob_s: wall 17 s incl. load | peak GPU mem 5.1 GiB | GPU util while loaded: mean 0% | Traceback (most recent call last):
+AGREE bs1 vs bs4_ob: label agreement {'subject': 0.995, 'background': 0.9975, 'perspective': 0.985, 'individuals': 1.0, 'text_classification': 0.9925, 'text_language': 0.9925} | max |logit diff| 1.671
+AGREE bs4_ob_s vs bs4_ob: label agreement {'subject': 1.0, 'background': 1.0, 'perspective': 0.99, 'individuals': 1.0, 'text_classification': 1.0, 'text_language': 0.9975} | max |logit diff| 1.067
+AGREE bs8_ob_s vs bs4_ob: label agreement {'subject': 1.0, 'background': 1.0, 'perspective': 0.99, 'individuals': 1.0, 'text_classification': 0.9975, 'text_language': 1.0} | max |logit diff| 1.386
+AGREE bs16_ob_s: n/a (FileNotFoundError: [Errno 2] No such file or directory: '/galaxus/work/runs/sp2/ours_bs16_ob_s/pred.csv')
+CONCURRENT OCR GPU workers=4 (model running): dev: 1200 images in 67s = 17.8 img/s wall (4 workers); per image CV 17.9 ms median, OCR 167 ms median / 196 ms mean; 0 errors
+OURS concurrent_bs8_ob_s: wall 135 s incl. load | peak GPU mem 37.1 GiB | GPU util while loaded: mean 83% | PREDICT done 401 rows, 0 fallbacks, 4.12 img/s -> /galaxus/work/runs/sp2/ours_concurrent_bs8_ob_s/pred.csv
+(Per-image jev_demo sample output stripped from public repository.)

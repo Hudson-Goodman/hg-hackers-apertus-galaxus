@@ -1,0 +1,8 @@
+features: 11876 images, formatter full
+vision tokenizer dtypes ['torch.float32']
+train pool 11667 holdout 209
+loaded /galaxus/work/runs/pmb6 s800
+EVAL loaded_s800 {"subject": 0.769, "background": 0.99, "perspective": 0.655, "individuals": 0.978, "text_classification": 0.758, "text_language": 0.648, "mean": 0.8} img/s 1.88
+ORIENT loaded_s800 gate 0.0841 missing cues so far 0
+logits -> /galaxus/work/runs/pmb6/check_s800/val_logits_loaded_s800.npz
+features missing for 0 prompts so far

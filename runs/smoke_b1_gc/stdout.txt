@@ -1,0 +1,40 @@
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+orient cues: 11876 images, 58 numbers
+features: 11876 images, formatter full
+
+
+
+
+
+tokenizer.json: reconstructing file: 100%|██████████| 44.0MB / 44.0MB, 4.22MB/s  
+
+
+
+
+For CUDA xIELU (experimental), `pip install git+https://github.com/nickjbrowning/XIELU`
+Download complete: ██████████| 16.1GB, 1.20GB/s  
+Reconstruction complete: 100%|██████████| 18.4GB / 18.4GB, 1.20GB/s  
+
+
+vision tokenizer dtypes ['torch.float32']
+trainable params: 79,691,776 || all params: 8,979,040,930 || trainable%: 0.8875
+train pool 9505 holdout 2371
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/galaxus/code/galaxus/src/galaxus/train.py:554: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  tot = tot + loss / (len(P.DIMS) if a.loss_norm == "fixed" else n) / a.ga; run.append(float(loss) / n)
+ep 0 step 20 loss 1.438 0.85s/it lr 6.4e-06 peak 22.6GiB
+ep 0 step 40 loss 0.929 0.83s/it lr 1.3e-05 peak 22.9GiB
+ep 0 step 60 loss 1.156 0.82s/it lr 1.7e-05 peak 23.0GiB
+ep 0 step 80 loss 1.061 0.82s/it lr 2.3e-05 peak 23.0GiB
+ep 0 step 100 loss 1.029 0.81s/it lr 2.8e-05 peak 23.0GiB
+ep 0 step 120 loss 0.906 0.81s/it lr 3.4e-05 peak 23.0GiB
+ep 0 step 140 loss 0.994 0.81s/it lr 3.8e-05 peak 23.0GiB
+ep 0 step 160 loss 0.991 0.81s/it lr 4.5e-05 peak 23.0GiB
+ep 0 step 180 loss 0.854 0.81s/it lr 4.9e-05 peak 23.0GiB
+ep 0 step 200 loss 0.888 0.81s/it lr 5.5e-05 peak 23.0GiB
+ep 0 step 220 loss 0.926 0.81s/it lr 6.0e-05 peak 23.0GiB
+ep 0 step 240 loss 0.745 0.81s/it lr 6.6e-05 peak 23.0GiB
+done 194.77262902259827
+smoke_b1_gc exit 0 wall 246 s
